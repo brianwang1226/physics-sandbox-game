@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wreckyard — Physics Sandbox</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0c1424; }
+  #game { position: fixed; inset: 0; margin: auto; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  noscript p { color: #fff; font: 16px sans-serif; text-align: center; margin-top: 40vh; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Wreckyard: a physics sandbox. Build towers, bridges and catapults, topple the gold star, land a ball in the basket."></canvas>
+<p id="status" role="status" aria-live="polite">Wreckyard is loading.</p>
+<noscript><p>Wreckyard needs JavaScript to run its physics.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
